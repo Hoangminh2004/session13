@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [54,8,47,5,66,4,55,2,87,47,56,32,94,47,22,0,99,11]
+        let dem=0;
+        let n = +prompt("nhap so muon kiem tra")
+        while(isNaN(n) || n<0){
+          n = +prompt("nhap lai so muon kiem tra")
+
+        }
+        for (let num of arr){
+            if (num === n){
+                dem +=1;
+            }
+        }
+        if (dem>0){
+            alert("số lần "+n+" xuất hiện trong mảng là "+dem)
+        } else{
+            alert("không có "+n+" trong mảng")
+        }
+    </script>
+</body>
+</html>

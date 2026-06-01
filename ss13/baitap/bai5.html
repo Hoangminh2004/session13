@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [];
+        let sumchan = 0;
+        let sumle = 0;
+        for (let i = 1; i <= 20; i++) {
+            arr.push(Math.floor(Math.random()*100))
+        }
+        for (let j =0; j<arr.length;j++){
+                if (arr[j] % 2 === 0){
+                    sumchan += arr[j] 
+                } else {
+                    sumle +=arr[j]
+                }
+            }
+            console.log("mảng:", arr)
+        alert("tổng của các số chăn có trong mảng là "+sumchan)
+        alert("tổng của các số le có trong mảng là "+sumle)
+
+        
+    </script>
+</body>
+</html>
